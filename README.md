@@ -32,3 +32,10 @@ Set an `API_KEY` environment variable to use your own key.
 Data comes from the US Department of Education College Scorecard.
 Admission rates and SAT averages come from an earlier year than the other data.
 Some values are `null` where no data is available.
+
+## Try it
+
+- https://college-admission-api.onrender.com/random
+- https://college-admission-api.onrender.com/search?name=babson
+
+The first request can take about a minute while the server wakes up.
